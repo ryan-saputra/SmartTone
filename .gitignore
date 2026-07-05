@@ -1,0 +1,23 @@
+# Uploaded audio files (backing track diunggah admin via form)
+# Folder tetap dipertahankan lewat .gitkeep
+assets/audio/*.mp3
+assets/audio/*.wav
+assets/audio/*.m4a
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Log & temporary
+*.log
+/tmp/
+
+# Laragon / lokal
+config/koneksi.local.php
